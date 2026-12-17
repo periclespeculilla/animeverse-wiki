@@ -20,4 +20,6 @@
 .genres-card li{padding:3px 0}
 .genres-card strong{color:var(--ink)}
 .genres-card em{color:var(--red);font-style:normal}
+.card-illustration{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.art-orbit{z-index:1;opacity:.45}
 @media(max-width:600px){.poster{height:190px}.poster-card h3{font-size:12px}.poster-card p{font-size:11px}.fact-grid{grid-template-columns:1fr}}

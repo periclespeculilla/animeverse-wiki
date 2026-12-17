@@ -8,7 +8,7 @@ Animeverse es una enciclopedia web original para explorar series de animación j
 **Objetivo general:** aplicar diseño web, programación, gestión de contenido y tecnologías de intercambio de datos en una wiki temática. **Específicos:** diseñar una interfaz adaptable; crear y consultar un catálogo; implementar persistencia local y SQLite; procesar XML/DTD/XSLT y documentar el despliegue.
 
 ## Temática y tecnologías
-Se eligió anime y series por su variedad de títulos, estudios, años y categorías, que permite explorar relaciones entre contenidos. Tecnologías: HTML5, CSS3, JavaScript, DOM, `localStorage`, Fetch, `DOMParser`, XML/DTD/XSLT, Python 3 estándar, `http.server` y SQLite. Las tarjetas muestran composiciones abstractas originales generadas con CSS, sin copiar personajes, pósteres ni imágenes de terceros. Las sinopsis son textos originales de síntesis.
+Se eligió anime y series por su variedad de títulos, estudios, años y categorías, que permite explorar relaciones entre contenidos. Tecnologías: HTML5, CSS3, JavaScript, DOM, `localStorage`, Fetch, `DOMParser`, XML/DTD/XSLT, Python 3 estándar, `http.server` y SQLite. Las tarjetas usan ilustraciones SVG conceptuales creadas para este proyecto; representan motivos generales sin copiar personajes, logotipos, pósteres ni imágenes de terceros. Las sinopsis son textos originales de síntesis.
 
 ## Arquitectura
 ```mermaid
@@ -60,7 +60,7 @@ El proyecto está listo para ejecutar localmente. Los datos del alumno se añadi
 - Actividad de regularización, Semana 17, Desarrollo de Aplicaciones Web, ITESI (documento proporcionado, 2026).
 - Encyclopaedia Britannica, “Anime”: https://www.britannica.com/art/anime-Japanese-animation
 - Sitios oficiales de editoriales y estudios de cada franquicia; confirmar fechas y atribuciones al ampliar las fichas.
-- Símbolos tipográficos y composición CSS creados para este prototipo; no se redistribuyen imágenes de franquicias.
+- Ilustraciones SVG conceptuales originales del proyecto, símbolos tipográficos y composición CSS; no se redistribuyen imágenes de franquicias.
 
 ## Entrega
 Repositorio: [añadir URL] · Sitio publicado: [añadir URL] · Video (3–5 min): [añadir URL]. GitHub Pages puede publicar la versión estática; el backend SQLite debe ir en servicio compatible para operar en Internet.

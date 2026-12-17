@@ -6,11 +6,18 @@ ROOT=Path(__file__).resolve().parents[1]; DB=ROOT/'database.sqlite'
 def connect():
     c=sqlite3.connect(DB); c.row_factory=sqlite3.Row; return c
 with connect() as c:
-    c.executescript('''CREATE TABLE IF NOT EXISTS series(id INTEGER PRIMARY KEY,title TEXT,year INTEGER,category TEXT,studio TEXT,score REAL,symbol TEXT,synopsis TEXT);CREATE TABLE IF NOT EXISTS comments(id INTEGER PRIMARY KEY,alias TEXT,message TEXT);''')
+    c.executescript('''CREATE TABLE IF NOT EXISTS series(id INTEGER PRIMARY KEY,title TEXT,year INTEGER,category TEXT,studio TEXT,score REAL,symbol TEXT,synopsis TEXT);CREATE TABLE IF NOT EXISTS comments(id INTEGER PRIMARY KEY,alias TEXT,message TEXT);CREATE TABLE IF NOT EXISTS app_meta(key TEXT PRIMARY KEY,value TEXT);''')
     if c.execute('select count(*) from series').fetchone()[0]==0:
         import xml.etree.ElementTree as ET
         root=ET.parse(ROOT/'data/catalogo.xml').getroot()
         c.executemany('INSERT INTO series VALUES(?,?,?,?,?,?,?,?)',[(int(n.get('id')),n.findtext('titulo'),int(n.findtext('anio')),n.findtext('categoria'),n.findtext('estudio'),float(n.findtext('nota')),n.findtext('simbolo'),n.findtext('sinopsis')) for n in root])
+        c.execute("INSERT OR REPLACE INTO app_meta(key,value) VALUES('catalog_synopsis','v2')")
+    elif c.execute("SELECT value FROM app_meta WHERE key='catalog_synopsis'").fetchone() is None:
+        # Migración única para la BD creada por la versión anterior del proyecto.
+        import xml.etree.ElementTree as ET
+        root=ET.parse(ROOT/'data/catalogo.xml').getroot()
+        c.executemany('UPDATE series SET synopsis=? WHERE id=?',[(n.findtext('sinopsis'),int(n.get('id'))) for n in root])
+        c.execute("INSERT INTO app_meta(key,value) VALUES('catalog_synopsis','v2')")
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*a,**kw): super().__init__(*a,directory=str(ROOT),**kw)
     def send_json(self,obj,status=200):

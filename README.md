@@ -8,7 +8,7 @@ Animeverse es una enciclopedia web original para explorar series de animación j
 **Objetivo general:** aplicar diseño web, programación, gestión de contenido y tecnologías de intercambio de datos en una wiki temática. **Específicos:** diseñar una interfaz adaptable; crear y consultar un catálogo; implementar persistencia local y SQLite; procesar XML/DTD/XSLT y documentar el despliegue.
 
 ## Temática y tecnologías
-Se eligió anime y series por su variedad de títulos, estudios, años y categorías, que permite explorar relaciones entre contenidos. Tecnologías: HTML5, CSS3, JavaScript, DOM, `localStorage`, Fetch, `DOMParser`, XML/DTD/XSLT, Python 3 estándar, `http.server` y SQLite. No usa pagos ni incorpora imágenes de terceros; el arte de las tarjetas es tipográfico/CSS.
+Se eligió anime y series por su variedad de títulos, estudios, años y categorías, que permite explorar relaciones entre contenidos. Tecnologías: HTML5, CSS3, JavaScript, DOM, `localStorage`, Fetch, `DOMParser`, XML/DTD/XSLT, Python 3 estándar, `http.server` y SQLite. Las tarjetas muestran composiciones abstractas originales generadas con CSS, sin copiar personajes, pósteres ni imágenes de terceros. Las sinopsis son textos originales de síntesis.
 
 ## Arquitectura
 ```mermaid
@@ -31,7 +31,8 @@ La cabecera fija enlaza las ocho secciones; el diseño usa fondo oscuro, acento 
 `index.html`, `css/styles.css`, `js/app.js`, `data/catalogo.xml`, `data/catalogo.dtd`, `data/catalogo.xsl`, `backend/server.py`, `docs/`. Al iniciar el backend se crea `database.sqlite` local automáticamente.
 
 ## Funcionalidades y datos
-- Búsqueda por título/categoría/estudio; selector de categoría; orden alfabético, año y nota.
+- Búsqueda por título/categoría/estudio; selector de categoría; orden alfabético, año y nota. Las 15 sinopsis ampliadas se cargan del XML en Pages y de SQLite en el servidor local.
+- Cronología horizontal adaptable: cada hito abre una explicación ampliada y un enlace a su fuente primaria.
 - Ficha de detalle; favoritos en `localStorage`; crear, editar y eliminar con confirmación.
 - Comentarios con alias y texto requeridos, límites de longitud; cuestionario con respuesta inmediata.
 - XML carga 15 fichas con `fetch` y `DOMParser`; el panel indica cuántas leyó. El servidor entrega `/api/catalogo.xml` desde SQLite.

@@ -1,19 +1,139 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE catalogo SYSTEM "catalogo.dtd">
 <catalogo>
-<serie id="1"><titulo>Dragon Ball</titulo><anio>1986</anio><categoria>Shonen</categoria><estudio>Toei Animation</estudio><nota>8.5</nota><simbolo>龍</simbolo><sinopsis>Las aventuras de Goku y sus amigos en busca de las esferas del dragón.</sinopsis></serie>
-<serie id="2"><titulo>Naruto</titulo><anio>2002</anio><categoria>Shonen</categoria><estudio>Studio Pierrot</estudio><nota>8.4</nota><simbolo>忍</simbolo><sinopsis>Naruto Uzumaki persigue su sueño de convertirse en Hokage.</sinopsis></serie>
-<serie id="3"><titulo>One Piece</titulo><anio>1999</anio><categoria>Aventura</categoria><estudio>Toei Animation</estudio><nota>9.0</nota><simbolo>海</simbolo><sinopsis>Monkey D. Luffy navega con su tripulación en busca del tesoro legendario.</sinopsis></serie>
-<serie id="4"><titulo>Death Note</titulo><anio>2006</anio><categoria>Seinen</categoria><estudio>Madhouse</estudio><nota>8.6</nota><simbolo>夜</simbolo><sinopsis>Un estudiante encuentra un cuaderno con poderes sobrenaturales.</sinopsis></serie>
-<serie id="5"><titulo>Sailor Moon</titulo><anio>1992</anio><categoria>Shoujo</categoria><estudio>Toei Animation</estudio><nota>7.8</nota><simbolo>月</simbolo><sinopsis>Usagi Tsukino descubre su destino como guardiana del amor y la justicia.</sinopsis></serie>
-<serie id="6"><titulo>Attack on Titan</titulo><anio>2013</anio><categoria>Shonen</categoria><estudio>Wit Studio</estudio><nota>9.1</nota><simbolo>壁</simbolo><sinopsis>La humanidad lucha por sobrevivir tras enormes murallas.</sinopsis></serie>
-<serie id="7"><titulo>My Hero Academia</titulo><anio>2016</anio><categoria>Shonen</categoria><estudio>Bones</estudio><nota>8.0</nota><simbolo>力</simbolo><sinopsis>Izuku Midoriya busca convertirse en héroe en una sociedad de dones.</sinopsis></serie>
-<serie id="8"><titulo>Fullmetal Alchemist: Brotherhood</titulo><anio>2009</anio><categoria>Aventura</categoria><estudio>Bones</estudio><nota>9.2</nota><simbolo>錬</simbolo><sinopsis>Dos hermanos alquimistas buscan recuperar lo que perdieron.</sinopsis></serie>
-<serie id="9"><titulo>Neon Genesis Evangelion</titulo><anio>1995</anio><categoria>Seinen</categoria><estudio>Gainax</estudio><nota>8.3</nota><simbolo>初</simbolo><sinopsis>Jóvenes pilotos defienden Tokio-3 de seres misteriosos.</sinopsis></serie>
-<serie id="10"><titulo>Demon Slayer</titulo><anio>2019</anio><categoria>Fantasía</categoria><estudio>ufotable</estudio><nota>8.7</nota><simbolo>鬼</simbolo><sinopsis>Tanjiro emprende un viaje para salvar a su hermana.</sinopsis></serie>
-<serie id="11"><titulo>Jujutsu Kaisen</titulo><anio>2020</anio><categoria>Fantasía</categoria><estudio>MAPPA</estudio><nota>8.6</nota><simbolo>呪</simbolo><sinopsis>Yuji Itadori se adentra en el mundo de las maldiciones.</sinopsis></serie>
-<serie id="12"><titulo>Spy x Family</titulo><anio>2022</anio><categoria>Shonen</categoria><estudio>Wit Studio</estudio><nota>8.3</nota><simbolo>家</simbolo><sinopsis>Una familia falsa esconde secretos para cumplir una misión.</sinopsis></serie>
-<serie id="13"><titulo>Frieren: Beyond Journey's End</titulo><anio>2023</anio><categoria>Fantasía</categoria><estudio>Madhouse</estudio><nota>9.0</nota><simbolo>旅</simbolo><sinopsis>Una elfa maga reflexiona sobre el tiempo tras una aventura épica.</sinopsis></serie>
-<serie id="14"><titulo>Haikyu!!</titulo><anio>2014</anio><categoria>Shonen</categoria><estudio>Production I.G</estudio><nota>8.7</nota><simbolo>飛</simbolo><sinopsis>Un equipo de voleibol escolar aspira a llegar a la cima.</sinopsis></serie>
-<serie id="15"><titulo>Cardcaptor Sakura</titulo><anio>1998</anio><categoria>Shoujo</categoria><estudio>Madhouse</estudio><nota>8.0</nota><simbolo>桜</simbolo><sinopsis>Sakura Kinomoto reúne cartas mágicas liberadas por accidente.</sinopsis></serie>
+  <serie id="1">
+    <titulo>Dragon Ball</titulo>
+    <anio>1986</anio>
+    <categoria>Shonen</categoria>
+    <estudio>Toei Animation</estudio>
+    <nota>8.5</nota>
+    <simbolo>龍</simbolo>
+    <sinopsis>Goku, un niño de gran fuerza y cola de mono, conoce a Bulma y emprende con ella la búsqueda de las siete esferas mágicas. En el camino encuentra amistades, rivales y maestros que lo impulsan a entrenar. La aventura mezcla artes marciales, humor y fantasía mientras Goku crece y enfrenta desafíos cada vez mayores.</sinopsis>
+  </serie>
+  <serie id="2">
+    <titulo>Naruto</titulo>
+    <anio>2002</anio>
+    <categoria>Shonen</categoria>
+    <estudio>Studio Pierrot</estudio>
+    <nota>8.4</nota>
+    <simbolo>忍</simbolo>
+    <sinopsis>Naruto Uzumaki es un joven ninja de la Aldea Oculta de la Hoja que sueña con convertirse en Hokage, el líder reconocido por su comunidad. Junto a Sakura y Sasuke, y bajo la guía de Kakashi, aprende técnicas y responsabilidades propias de su equipo. La serie explora la perseverancia, la amistad y el peso de la soledad.</sinopsis>
+  </serie>
+  <serie id="3">
+    <titulo>One Piece</titulo>
+    <anio>1999</anio>
+    <categoria>Aventura</categoria>
+    <estudio>Toei Animation</estudio>
+    <nota>9.0</nota>
+    <simbolo>海</simbolo>
+    <sinopsis>Monkey D. Luffy reúne una tripulación y navega por mares impredecibles en busca del tesoro conocido como One Piece. Cada isla presenta nuevas culturas, adversarios y dilemas que ponen a prueba la confianza entre los Sombrero de Paja. Aventura, humor y lealtad sostienen una historia coral de largo recorrido.</sinopsis>
+  </serie>
+  <serie id="4">
+    <titulo>Death Note</titulo>
+    <anio>2006</anio>
+    <categoria>Seinen</categoria>
+    <estudio>Madhouse</estudio>
+    <nota>8.6</nota>
+    <simbolo>夜</simbolo>
+    <sinopsis>Light Yagami encuentra un cuaderno sobrenatural capaz de causar la muerte de la persona cuyo nombre se escribe en él. Convencido de que puede imponer justicia, Light inicia una peligrosa partida de estrategia con el detective L. El thriller plantea preguntas sobre poder, responsabilidad y quién tiene derecho a decidir qué es justicia.</sinopsis>
+  </serie>
+  <serie id="5">
+    <titulo>Sailor Moon</titulo>
+    <anio>1992</anio>
+    <categoria>Shoujo</categoria>
+    <estudio>Toei Animation</estudio>
+    <nota>7.8</nota>
+    <simbolo>月</simbolo>
+    <sinopsis>Usagi Tsukino, una estudiante distraída, descubre que puede transformarse en Sailor Moon y recibe la misión de proteger la Tierra. Con otras guardianas y la guía de una gata llamada Luna, busca objetos mágicos y enfrenta amenazas ocultas. La serie combina fantasía, amistad, romance y crecimiento personal.</sinopsis>
+  </serie>
+  <serie id="6">
+    <titulo>Attack on Titan</titulo>
+    <anio>2013</anio>
+    <categoria>Shonen</categoria>
+    <estudio>Wit Studio</estudio>
+    <nota>9.1</nota>
+    <simbolo>壁</simbolo>
+    <sinopsis>Eren Yeager vive en una sociedad protegida por enormes murallas frente a criaturas gigantes conocidas como titanes. Tras una catástrofe, se une al cuerpo militar junto con Mikasa y Armin para defender a la humanidad y buscar respuestas. La historia desarrolla sus misterios a través de conflictos, decisiones difíciles y distintas perspectivas sobre la libertad.</sinopsis>
+  </serie>
+  <serie id="7">
+    <titulo>My Hero Academia</titulo>
+    <anio>2016</anio>
+    <categoria>Shonen</categoria>
+    <estudio>Bones</estudio>
+    <nota>8.0</nota>
+    <simbolo>力</simbolo>
+    <sinopsis>En un mundo donde la mayoría de las personas desarrolla habilidades especiales llamadas dones, Izuku Midoriya nace sin una. Su admiración por los héroes lo lleva a ingresar a la Academia U.A. y aprender junto a sus compañeros. La serie pregunta qué significa ser héroe y muestra el esfuerzo que exige usar el poder para ayudar.</sinopsis>
+  </serie>
+  <serie id="8">
+    <titulo>Fullmetal Alchemist: Brotherhood</titulo>
+    <anio>2009</anio>
+    <categoria>Aventura</categoria>
+    <estudio>Bones</estudio>
+    <nota>9.2</nota>
+    <simbolo>錬</simbolo>
+    <sinopsis>Los hermanos Edward y Alphonse Elric intentan recuperar sus cuerpos después de que una transmutación alquímica prohibida sale mal. Su búsqueda de la Piedra Filosofal los conduce a una conspiración que conecta el destino de su país con el principio de intercambio equivalente. La aventura une acción, humor y reflexión sobre sacrificio y responsabilidad.</sinopsis>
+  </serie>
+  <serie id="9">
+    <titulo>Neon Genesis Evangelion</titulo>
+    <anio>1995</anio>
+    <categoria>Seinen</categoria>
+    <estudio>Gainax</estudio>
+    <nota>8.3</nota>
+    <simbolo>初</simbolo>
+    <sinopsis>Shinji Ikari llega a Tokio-3 y es convocado por su padre para pilotar una unidad Evangelion contra seres llamados Ángeles. En NERV conoce a Rei, Asuka y otros personajes que también cargan expectativas y heridas propias. La serie combina ciencia ficción apocalíptica con un retrato íntimo de la identidad y las relaciones humanas.</sinopsis>
+  </serie>
+  <serie id="10">
+    <titulo>Demon Slayer</titulo>
+    <anio>2019</anio>
+    <categoria>Fantasía</categoria>
+    <estudio>ufotable</estudio>
+    <nota>8.7</nota>
+    <simbolo>鬼</simbolo>
+    <sinopsis>Después de que un demonio ataca a su familia, Tanjiro Kamado se une al Cuerpo de Cazadores de Demonios y busca una forma de devolver a su hermana Nezuko a su condición humana. Su viaje reúne entrenamiento, aliados y enfrentamientos con demonios de distintas habilidades. La historia enfatiza el vínculo familiar, la compasión y la perseverancia.</sinopsis>
+  </serie>
+  <serie id="11">
+    <titulo>Jujutsu Kaisen</titulo>
+    <anio>2020</anio>
+    <categoria>Fantasía</categoria>
+    <estudio>MAPPA</estudio>
+    <nota>8.6</nota>
+    <simbolo>呪</simbolo>
+    <sinopsis>Yuji Itadori entra en contacto con un objeto maldito y termina compartiendo su cuerpo con una poderosa maldición. Para proteger a otras personas, se incorpora a la escuela técnica de hechicería de Tokio y aprende a combatir junto a sus compañeros. La serie presenta un mundo de energía maldita, decisiones arriesgadas y vínculos bajo presión.</sinopsis>
+  </serie>
+  <serie id="12">
+    <titulo>Spy x Family</titulo>
+    <anio>2022</anio>
+    <categoria>Shonen</categoria>
+    <estudio>Wit Studio</estudio>
+    <nota>8.3</nota>
+    <simbolo>家</simbolo>
+    <sinopsis>El espía conocido como Twilight debe formar una familia ficticia para cumplir una misión de paz. Sin conocer todos los secretos de los demás, adopta a Anya y se casa con Yor; cada integrante oculta una vida propia. La comedia surge de sus intentos por mantener la fachada mientras aprenden a cuidarse de verdad.</sinopsis>
+  </serie>
+  <serie id="13">
+    <titulo>Frieren: Beyond Journey's End</titulo>
+    <anio>2023</anio>
+    <categoria>Fantasía</categoria>
+    <estudio>Madhouse</estudio>
+    <nota>9.0</nota>
+    <simbolo>旅</simbolo>
+    <sinopsis>Tras derrotar al rey demonio, la maga elfa Frieren se separa de sus compañeros humanos y comprende cuánto más tiempo vive que ellos. Años después inicia un nuevo viaje con Fern y Stark para conocer mejor a las personas y los recuerdos que dejó atrás. La fantasía se centra en el paso del tiempo, la memoria y los lazos cotidianos.</sinopsis>
+  </serie>
+  <serie id="14">
+    <titulo>Haikyu!!</titulo>
+    <anio>2014</anio>
+    <categoria>Shonen</categoria>
+    <estudio>Production I.G</estudio>
+    <nota>8.7</nota>
+    <simbolo>飛</simbolo>
+    <sinopsis>Shoyo Hinata se une al club de voleibol de la preparatoria Karasuno pese a su baja estatura. Allí debe aprender a coordinarse con Tobio Kageyama, su antiguo rival, y con un equipo que busca recuperar su prestigio. La serie transforma cada entrenamiento y partido en una oportunidad para aprender cooperación, estrategia y confianza.</sinopsis>
+  </serie>
+  <serie id="15">
+    <titulo>Cardcaptor Sakura</titulo>
+    <anio>1998</anio>
+    <categoria>Shoujo</categoria>
+    <estudio>Madhouse</estudio>
+    <nota>8.0</nota>
+    <simbolo>桜</simbolo>
+    <sinopsis>Sakura Kinomoto libera accidentalmente un conjunto de cartas mágicas y acepta reunirlas antes de que causen problemas. Con la ayuda de Keroberos, Tomoyo y sus amistades, descubre cómo usar sus nuevas habilidades y asumir responsabilidades. La aventura mezcla fantasía amable, vida escolar y vínculos afectivos.</sinopsis>
+  </serie>
 </catalogo>

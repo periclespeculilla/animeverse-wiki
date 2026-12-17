@@ -1,0 +1,10 @@
+<!ELEMENT catalogo (serie+)>
+<!ELEMENT serie (titulo, anio, categoria, estudio, nota, simbolo, sinopsis)>
+<!ATTLIST serie id ID #REQUIRED>
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT estudio (#PCDATA)>
+<!ELEMENT nota (#PCDATA)>
+<!ELEMENT simbolo (#PCDATA)>
+<!ELEMENT sinopsis (#PCDATA)>

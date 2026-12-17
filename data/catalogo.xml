@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo>
+<serie id="1"><titulo>Dragon Ball</titulo><anio>1986</anio><categoria>Shonen</categoria><estudio>Toei Animation</estudio><nota>8.5</nota><simbolo>龍</simbolo><sinopsis>Las aventuras de Goku y sus amigos en busca de las esferas del dragón.</sinopsis></serie>
+<serie id="2"><titulo>Naruto</titulo><anio>2002</anio><categoria>Shonen</categoria><estudio>Studio Pierrot</estudio><nota>8.4</nota><simbolo>忍</simbolo><sinopsis>Naruto Uzumaki persigue su sueño de convertirse en Hokage.</sinopsis></serie>
+<serie id="3"><titulo>One Piece</titulo><anio>1999</anio><categoria>Aventura</categoria><estudio>Toei Animation</estudio><nota>9.0</nota><simbolo>海</simbolo><sinopsis>Monkey D. Luffy navega con su tripulación en busca del tesoro legendario.</sinopsis></serie>
+<serie id="4"><titulo>Death Note</titulo><anio>2006</anio><categoria>Seinen</categoria><estudio>Madhouse</estudio><nota>8.6</nota><simbolo>夜</simbolo><sinopsis>Un estudiante encuentra un cuaderno con poderes sobrenaturales.</sinopsis></serie>
+<serie id="5"><titulo>Sailor Moon</titulo><anio>1992</anio><categoria>Shoujo</categoria><estudio>Toei Animation</estudio><nota>7.8</nota><simbolo>月</simbolo><sinopsis>Usagi Tsukino descubre su destino como guardiana del amor y la justicia.</sinopsis></serie>
+<serie id="6"><titulo>Attack on Titan</titulo><anio>2013</anio><categoria>Shonen</categoria><estudio>Wit Studio</estudio><nota>9.1</nota><simbolo>壁</simbolo><sinopsis>La humanidad lucha por sobrevivir tras enormes murallas.</sinopsis></serie>
+<serie id="7"><titulo>My Hero Academia</titulo><anio>2016</anio><categoria>Shonen</categoria><estudio>Bones</estudio><nota>8.0</nota><simbolo>力</simbolo><sinopsis>Izuku Midoriya busca convertirse en héroe en una sociedad de dones.</sinopsis></serie>
+<serie id="8"><titulo>Fullmetal Alchemist: Brotherhood</titulo><anio>2009</anio><categoria>Aventura</categoria><estudio>Bones</estudio><nota>9.2</nota><simbolo>錬</simbolo><sinopsis>Dos hermanos alquimistas buscan recuperar lo que perdieron.</sinopsis></serie>
+<serie id="9"><titulo>Neon Genesis Evangelion</titulo><anio>1995</anio><categoria>Seinen</categoria><estudio>Gainax</estudio><nota>8.3</nota><simbolo>初</simbolo><sinopsis>Jóvenes pilotos defienden Tokio-3 de seres misteriosos.</sinopsis></serie>
+<serie id="10"><titulo>Demon Slayer</titulo><anio>2019</anio><categoria>Fantasía</categoria><estudio>ufotable</estudio><nota>8.7</nota><simbolo>鬼</simbolo><sinopsis>Tanjiro emprende un viaje para salvar a su hermana.</sinopsis></serie>
+<serie id="11"><titulo>Jujutsu Kaisen</titulo><anio>2020</anio><categoria>Fantasía</categoria><estudio>MAPPA</estudio><nota>8.6</nota><simbolo>呪</simbolo><sinopsis>Yuji Itadori se adentra en el mundo de las maldiciones.</sinopsis></serie>
+<serie id="12"><titulo>Spy x Family</titulo><anio>2022</anio><categoria>Shonen</categoria><estudio>Wit Studio</estudio><nota>8.3</nota><simbolo>家</simbolo><sinopsis>Una familia falsa esconde secretos para cumplir una misión.</sinopsis></serie>
+<serie id="13"><titulo>Frieren: Beyond Journey's End</titulo><anio>2023</anio><categoria>Fantasía</categoria><estudio>Madhouse</estudio><nota>9.0</nota><simbolo>旅</simbolo><sinopsis>Una elfa maga reflexiona sobre el tiempo tras una aventura épica.</sinopsis></serie>
+<serie id="14"><titulo>Haikyu!!</titulo><anio>2014</anio><categoria>Shonen</categoria><estudio>Production I.G</estudio><nota>8.7</nota><simbolo>飛</simbolo><sinopsis>Un equipo de voleibol escolar aspira a llegar a la cima.</sinopsis></serie>
+<serie id="15"><titulo>Cardcaptor Sakura</titulo><anio>1998</anio><categoria>Shoujo</categoria><estudio>Madhouse</estudio><nota>8.0</nota><simbolo>桜</simbolo><sinopsis>Sakura Kinomoto reúne cartas mágicas liberadas por accidente.</sinopsis></serie>
+</catalogo>

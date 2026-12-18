@@ -25,7 +25,7 @@ Cliente-servidor: el navegador presenta y procesa la interfaz; Python recibe sol
 Web 1.0: consulta estática; 2.0: aportes y contenido interactivo; 3.0 suele asociarse a datos enlazados, semántica y experiencias descentralizadas. La wiki tiene lectura, búsqueda, comentarios y CRUD (rasgos 2.0); XML estructurado habilita intercambio, pero por sí solo no convierte la aplicación en Web 3.0.
 
 ## Interfaz y vistas
-La cabecera fija enlaza las ocho secciones; el diseño usa fondo oscuro, acento coral, kanji como identidad tipográfica, tarjetas, filtros y cuadrículas que se adaptan a móvil. La galería es una composición original CSS. Boceto conceptual: barra superior y búsqueda → portada dividida en texto/arte → catálogo en tarjetas → secciones editoriales → pie. Las capturas reales de funcionamiento se guardarán en `docs/evidencias/`.
+La cabecera fija enlaza las ocho secciones; el diseño usa fondo oscuro, acento coral, kanji como identidad tipográfica, tarjetas, filtros y cuadrículas que se adaptan a móvil. La galería es una composición original CSS. Boceto conceptual: barra superior y búsqueda → portada dividida en texto/arte → catálogo en tarjetas → secciones editoriales → pie. Las capturas de funcionamiento se presentan en la sección de evidencias.
 
 ## Archivos
 `index.html`, `css/styles.css`, `js/app.js`, `data/catalogo.xml`, `data/catalogo.dtd`, `data/catalogo.xsl`, `backend/server.py`, `docs/`. Al iniciar el backend se crea `database.sqlite` local automáticamente.
@@ -54,7 +54,7 @@ Usa navegación o buscador; el catálogo permite filtrar y ordenar. “Ver ficha
 ## Seguridad, límites y trabajo pendiente
 El servidor es demostrativo para uso local: no tiene autenticación/roles ni está preparado para Internet. Usar datos ficticios; no alojarlo públicamente tal cual. Para producción: HTTPS, autenticación administrativa, validación del lado servidor, control de acceso, límites por IP, protección CSRF, escape de salida, copias y base administrada. Los endpoints actuales deben endurecerse antes de publicar CRUD/comentarios.
 
-El repositorio y la aplicación web ya están publicados. Las evidencias de pantalla y el video demostrativo aún deben agregarse antes de entregar. La versión publicada es estática; el backend Python y SQLite se ejecutan localmente para demostrar las funciones conectadas a la base de datos. Consulta la [guía de capturas y entrega](docs/GUIA_ENTREGA.md) y el [guion del video](docs/GUION_VIDEO.md).
+El repositorio y la aplicación web están publicados. La versión publicada es estática; el backend Python y SQLite se ejecutan localmente para demostrar las funciones conectadas a la base de datos.
 
 ## Referencias y créditos
 - Actividad de regularización, Semana 17, Desarrollo de Aplicaciones Web, ITESI (documento proporcionado, 2026).
@@ -64,18 +64,31 @@ El repositorio y la aplicación web ya están publicados. Las evidencias de pant
 
 ## Evidencias de funcionamiento
 
-Guarda capturas PNG auténticas de la aplicación ejecutándose en `docs/evidencias/`. Tómalas después de publicar los últimos cambios y recargar la página con Ctrl+F5. No uses maquetas como evidencia.
+Las siguientes capturas muestran las interfaces y funciones principales de Animeverse.
 
-1. `01-inicio.png`: inicio y navegación.
-2. `02-catalogo-filtros.png`: catálogo con búsqueda o filtro aplicado.
-3. `03-ficha-favorito.png`: ficha abierta y favorito marcado.
-4. `04-comunidad.png`: cuestionario y comentarios.
-5. `05-xml.png`: catálogo después de cargar/actualizar los datos XML en el servidor local.
-6. `06-admin-crud.png`: formulario de administración y una ficha de prueba añadida.
-7. `07-movil.png`: diseño adaptable en vista móvil.
-8. `08-pages.png`: URL pública y página cargada.
+### Inicio y navegación
+![Inicio y navegación](docs/evidencias/01-inicio.png)
 
-Cuando las guardes, insértalas aquí con enlaces relativos, por ejemplo: `![Inicio](docs/evidencias/01-inicio.png)`. Comprueba que cada archivo esté incluido en el repositorio.
+### Catálogo con filtros
+![Catálogo con búsqueda o filtro aplicado](docs/evidencias/02-catalogo-filtros.png)
+
+### Ficha y favoritos
+![Ficha informativa con favorito](docs/evidencias/03-ficha-favorito.png)
+
+### Comunidad y cuestionario
+![Comunidad y cuestionario](docs/evidencias/04-comunidad.png)
+
+### Carga de datos XML
+![Catálogo cargado desde XML](docs/evidencias/05-xml.png)
+
+### Administración CRUD
+![Panel de administración](docs/evidencias/06-admin-crud.png)
+
+### Vista móvil
+![Diseño adaptable en vista móvil](docs/evidencias/07-movil.jpeg)
+
+### Sitio publicado
+![Animeverse publicado en GitHub Pages](docs/evidencias/08-pages.png)
 
 ## Entrega
 
@@ -84,8 +97,8 @@ Cuando las guardes, insértalas aquí con enlaces relativos, por ejemplo: `![Ini
 - **Grupo:** ISVC52A
 - **Proyecto:** Animeverse Wiki
 - **Temática:** Anime y series
-- **Repositorio:** https://github.com/periclespeculilla/animeverse-wiki
-- **Aplicación publicada:** https://periclespeculilla.github.io/animeverse-wiki/
-- **Video demostrativo (3–5 min):** pendiente de grabar y agregar el enlace.
+- **Repositorio:** [animeverse-wiki](https://github.com/periclespeculilla/animeverse-wiki)
+- **Aplicación publicada:** [Animeverse Wiki](https://periclespeculilla.github.io/animeverse-wiki/)
+- **Video demostrativo (3–5 min):** enlace pendiente.
 
 La página publicada en GitHub Pages permite consultar el frontend estático. Para demostrar SQLite, el CRUD conectado, los comentarios y el servicio XML, ejecuta el backend local como indica la sección de instalación.

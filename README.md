@@ -99,6 +99,6 @@ Las siguientes capturas muestran las interfaces y funciones principales de Anime
 - **Temática:** Anime y series
 - **Repositorio:** [animeverse-wiki](https://github.com/periclespeculilla/animeverse-wiki)
 - **Aplicación publicada:** [Animeverse Wiki](https://periclespeculilla.github.io/animeverse-wiki/)
-- **Video demostrativo (3–5 min):** enlace pendiente.
+- **Video demostrativo (3–5 min):** [Ver presentación en YouTube](https://youtu.be/40snquTRjHg)
 
 La página publicada en GitHub Pages permite consultar el frontend estático. Para demostrar SQLite, el CRUD conectado, los comentarios y el servicio XML, ejecuta el backend local como indica la sección de instalación.
